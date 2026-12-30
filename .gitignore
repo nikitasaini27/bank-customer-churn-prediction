@@ -1,0 +1,17 @@
+# Secrets
+.streamlit/secrets.toml
+
+# Original dataset
+data/raw/
+data/processed/
+
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.env
